@@ -38,7 +38,7 @@ export default function PatientForm() {
         <h2 className="font-black text-3xl text-center">Patient tracker {activeId ? 'Edit' : 'Add'}</h2>
 
         <p className="text-lg mt-5 text-center mb-10">
-            Add Pacient and {''}
+            Add Patient and {''}
             <span className="text-indigo-600 font-bold">Management</span>
         </p>
 
